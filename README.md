@@ -14,7 +14,7 @@ The following image is the project's Power BI dashboard interface preview.
 
 The workflow below shows the end-to-end process, from source data to business insights.
 
-![E-Commerce Analytics Workflow](docs/workflow.svg)
+![E-Commerce Analytics Workflow](https://raw.githubusercontent.com/Zohaibcode740/ecommerce-sales-data-analytics/main/docs/workflow.svg)
 
 ## Business Problem
 
