@@ -1,0 +1,61 @@
+product_id,product_name,category,list_price_pkr,unit_cost_pkr
+P001,Headphones Model 1,Electronics,20710.07,10937.49
+P002,Smartphone Model 2,Electronics,7048.46,5150.77
+P003,Keyboard Model 3,Electronics,9254.76,6991.84
+P004,Monitor Model 1,Electronics,4166.0,2482.77
+P005,Power Bank Model 2,Electronics,9293.65,5214.11
+P006,Headphones Model 3,Electronics,30613.05,22867.85
+P007,Smartphone Model 1,Electronics,41822.16,26711.44
+P008,Keyboard Model 2,Electronics,30112.87,15879.45
+P009,Monitor Model 3,Electronics,5086.61,3363.95
+P010,Power Bank Model 1,Electronics,17529.37,12024.87
+P011,Headphones Model 2,Electronics,1848.86,1404.88
+P012,Smartphone Model 3,Electronics,5754.71,3821.25
+P013,Keyboard Model 1,Electronics,2366.1,1823.92
+P014,Monitor Model 2,Electronics,34835.42,25307.47
+P015,Power Bank Model 3,Electronics,3144.46,2031.02
+P016,Blender Model 1,Home & Kitchen,48851.18,25692.3
+P017,Cookware Model 2,Home & Kitchen,1233.15,912.61
+P018,Vacuum Model 3,Home & Kitchen,2899.74,2114.69
+P019,Lamp Model 1,Home & Kitchen,2663.32,1705.39
+P020,Storage Box Model 2,Home & Kitchen,12980.34,9443.39
+P021,Blender Model 3,Home & Kitchen,8085.04,4489.82
+P022,Cookware Model 1,Home & Kitchen,30674.48,21151.46
+P023,Vacuum Model 2,Home & Kitchen,1983.67,1321.44
+P024,Lamp Model 3,Home & Kitchen,1838.34,1253.09
+P025,Storage Box Model 1,Home & Kitchen,3651.25,2674.43
+P026,Blender Model 2,Home & Kitchen,16997.95,10371.64
+P027,Cookware Model 3,Home & Kitchen,2190.41,1578.31
+P028,Vacuum Model 1,Home & Kitchen,20247.44,14904.0
+P029,Lamp Model 2,Home & Kitchen,15922.02,11974.93
+P030,Storage Box Model 3,Home & Kitchen,40957.66,26414.29
+P031,Sneakers Model 1,Fashion,1494.75,779.29
+P032,Backpack Model 2,Fashion,7641.2,5010.59
+P033,Jacket Model 3,Fashion,33202.86,20779.39
+P034,T-Shirt Model 1,Fashion,4512.93,2771.94
+P035,Watch Model 2,Fashion,14899.49,9804.74
+P036,Sneakers Model 3,Fashion,1805.31,1184.92
+P037,Backpack Model 1,Fashion,21059.93,12877.56
+P038,Jacket Model 2,Fashion,1727.69,1155.26
+P039,T-Shirt Model 3,Fashion,8889.77,5475.42
+P040,Watch Model 1,Fashion,11477.44,6975.32
+P041,Sneakers Model 2,Fashion,30806.6,21058.25
+P042,Backpack Model 3,Fashion,17843.16,10150.05
+P043,Jacket Model 1,Fashion,5657.29,3736.5
+P044,T-Shirt Model 2,Fashion,6727.3,3943.86
+P045,Watch Model 3,Fashion,4446.81,2743.8
+P046,Skincare Set Model 1,Beauty,2499.8,1368.34
+P047,Hair Dryer Model 2,Beauty,15296.87,8129.18
+P048,Perfume Model 3,Beauty,3043.22,2217.31
+P049,Makeup Kit Model 1,Beauty,5191.13,2857.54
+P050,Trimmer Model 2,Beauty,3997.86,2382.24
+P051,Skincare Set Model 3,Beauty,24023.93,15750.44
+P052,Hair Dryer Model 1,Beauty,1905.95,1351.14
+P053,Perfume Model 2,Beauty,3000.46,1911.11
+P054,Makeup Kit Model 3,Beauty,3910.42,2979.03
+P055,Trimmer Model 1,Beauty,5759.98,3372.6
+P056,Skincare Set Model 2,Beauty,8750.87,5805.83
+P057,Hair Dryer Model 3,Beauty,4541.69,3116.46
+P058,Perfume Model 1,Beauty,21984.0,14475.45
+P059,Makeup Kit Model 2,Beauty,4542.09,2655.02
+P060,Trimmer Model 3,Beauty,4706.16,3337.0

@@ -1,0 +1,16 @@
+table,column,description,type
+orders_raw,order_id,Unique order identifier,Text
+orders_raw,customer_id,Customer foreign key; one deliberate invalid key exists,Text
+orders_raw,order_date,Order placement date,Date
+orders_raw,sales_channel,Sales channel,Category
+orders_raw,region,Sales region; one missing value intentionally injected,Category
+orders_raw,order_status,"Delivered, Cancelled, or Returned",Category
+orders_raw,shipping_days,Days to ship; blank for cancelled orders,Integer
+order_items_raw,order_line_id,Unique order line; one duplicate intentionally injected,Text
+order_items_raw,order_id,Order foreign key,Text
+order_items_raw,product_id,Product foreign key,Text
+order_items_raw,quantity,Units; one zero value intentionally injected,Integer
+order_items_raw,unit_price_pkr,Selling price per unit; one negative value injected,Decimal
+order_items_raw,discount_rate,Discount fraction from 0 to 1; one invalid value injected,Decimal
+products,unit_cost_pkr,Unit cost used to calculate gross profit,Decimal
+customers,segment,Customer segment,Category
